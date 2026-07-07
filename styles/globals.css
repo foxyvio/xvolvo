@@ -1,0 +1,37 @@
+html,
+body,
+#__next {
+  min-height: 100%;
+  margin: 0;
+  background: #0b0f19;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  color: #fff;
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+button:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #00f2fe;
+  outline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+  main {
+    padding: 18px !important;
+  }
+
+  section[style*="grid-template-columns"] {
+    grid-template-columns: 1fr !important;
+  }
+}
